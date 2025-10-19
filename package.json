@@ -1,0 +1,19 @@
+{
+  "name": "fruit-inventory-app",
+  "version": "1.0.0",
+  "description": "Fruit vendor inventory image analyzer with OpenAI suggestions + daily email",
+  "main": "server.js",
+  "scripts": {
+    "start": "node init && node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.32.0",
+    "nodemailer": "^6.9.3",
+    "node-cron": "^3.0.2",
+    "openai": "^4.0.0",
+    "dotenv": "^16.0.3",
+    "uuid": "^9.0.0"
+  }
+}
